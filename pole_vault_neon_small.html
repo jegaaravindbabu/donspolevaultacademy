@@ -1,0 +1,114 @@
+
+<div style="display:flex; flex-direction:column; align-items:center; gap:12px; padding:1.5rem 0;">
+  <div style="background:#0a0a0f; border-radius:12px; padding:16px; display:inline-block; box-shadow: 0 0 24px #00ffe755;">
+    <svg width="64" height="64" viewBox="0 0 64 64" role="img" xmlns="http://www.w3.org/2000/svg">
+      <title>Pole vaulter icon</title>
+      <desc>Animated neon pole vaulter cycling through run, plant, vault, land</desc>
+      <defs>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="1.2" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <style>
+          .ng { stroke:#00ffe7; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; fill:none; filter:url(#glow); }
+          .np { stroke:#ffaa00; stroke-width:2; stroke-linecap:round; fill:none; filter:url(#glow); }
+          .nh { fill:#00ffe7; filter:url(#glow); }
+          .nb { stroke:#ff3c6e; stroke-width:2; stroke-linecap:round; fill:none; filter:url(#glow); }
+          .gnd { stroke:#333; stroke-width:1; }
+          .mat { fill:#00ffe7; opacity:0.12; }
+
+          #r1 { animation: sRun 6s infinite; }
+          #r2 { animation: sPlant 6s infinite; }
+          #r3 { animation: sOver 6s infinite; }
+          #r4 { animation: sLand 6s infinite; }
+
+          @keyframes sRun {
+            0%,32%   { opacity:1; }
+            33%,100% { opacity:0; }
+          }
+          @keyframes sPlant {
+            0%,32%   { opacity:0; }
+            33%,60%  { opacity:1; }
+            61%,100% { opacity:0; }
+          }
+          @keyframes sOver {
+            0%,60%   { opacity:0; }
+            61%,85%  { opacity:1; }
+            86%,100% { opacity:0; }
+          }
+          @keyframes sLand {
+            0%,85%   { opacity:0; }
+            86%,100% { opacity:1; }
+          }
+
+          #r1 { animation: sRun 6s infinite, bob 6s infinite; }
+          @keyframes bob {
+            0%   { transform:translateX(0) translateY(0); }
+            8%   { transform:translateX(3px) translateY(-1px); }
+            16%  { transform:translateX(6px) translateY(0); }
+            24%  { transform:translateX(9px) translateY(-1px); }
+            32%  { transform:translateX(11px) translateY(0); }
+            33%  { transform:translateX(0) translateY(0); }
+            100% { transform:translateX(0) translateY(0); }
+          }
+        </style>
+      </defs>
+
+      <!-- ground -->
+      <line class="gnd" x1="2" y1="54" x2="62" y2="54"/>
+      <!-- uprights -->
+      <line stroke="#444" stroke-width="1" x1="40" y1="26" x2="40" y2="54"/>
+      <line stroke="#444" stroke-width="1" x1="47" y1="26" x2="47" y2="54"/>
+      <!-- bar -->
+      <line class="nb" x1="38" y1="26" x2="49" y2="26"/>
+      <!-- mat -->
+      <rect class="mat" x="36" y="46" width="16" height="8" rx="3"/>
+
+      <!-- PHASE 1: run -->
+      <g id="r1">
+        <line class="np" x1="16" y1="36" x2="28" y2="50"/>
+        <circle class="nh" cx="18" cy="30" r="3"/>
+        <line class="ng" x1="18" y1="33" x2="18" y2="44"/>
+        <line class="ng" x1="18" y1="37" x2="14" y2="33"/>
+        <line class="ng" x1="18" y1="39" x2="22" y2="36"/>
+        <line class="ng" x1="18" y1="44" x2="14" y2="54"/>
+        <line class="ng" x1="18" y1="44" x2="23" y2="50"/>
+        <line class="ng" x1="23" y1="50" x2="24" y2="54"/>
+      </g>
+
+      <!-- PHASE 2: plant -->
+      <g id="r2">
+        <line class="np" x1="34" y1="54" x2="28" y2="22"/>
+        <circle class="nh" cx="28" cy="28" r="3"/>
+        <line class="ng" x1="28" y1="31" x2="28" y2="44"/>
+        <line class="ng" x1="28" y1="33" x2="28" y2="26"/>
+        <line class="ng" x1="28" y1="44" x2="34" y2="54"/>
+        <line class="ng" x1="28" y1="44" x2="23" y2="50"/>
+        <line class="ng" x1="23" y1="50" x2="21" y2="54"/>
+      </g>
+
+      <!-- PHASE 3: over bar -->
+      <g id="r3">
+        <path class="np" d="M40 54 Q36 36 38 22"/>
+        <circle class="nh" cx="36" cy="20" r="3"/>
+        <line class="ng" x1="38" y1="22" x2="44" y2="21"/>
+        <line class="ng" x1="39" y1="23" x2="36" y2="30"/>
+        <line class="ng" x1="44" y1="21" x2="50" y2="18"/>
+        <line class="ng" x1="50" y1="18" x2="54" y2="14"/>
+        <line class="ng" x1="44" y1="21" x2="49" y2="22"/>
+      </g>
+
+      <!-- PHASE 4: land -->
+      <g id="r4">
+        <circle class="nh" cx="43" cy="40" r="3"/>
+        <line class="ng" x1="43" y1="43" x2="43" y2="50"/>
+        <line class="ng" x1="43" y1="46" x2="38" y2="43"/>
+        <line class="ng" x1="43" y1="46" x2="48" y2="43"/>
+        <line class="ng" x1="43" y1="50" x2="40" y2="54"/>
+        <line class="ng" x1="43" y1="50" x2="46" y2="54"/>
+        <line class="np" x1="30" y1="54" x2="55" y2="52" opacity="0.4"/>
+      </g>
+    </svg>
+  </div>
+  <p style="font-size:11px; color:#00ffe7; opacity:0.6; margin:0; font-family:monospace; letter-spacing:0.08em;">POLE VAULT</p>
+</div>

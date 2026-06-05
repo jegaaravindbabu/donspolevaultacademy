@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Don's Pole Vault Academy</title>
+  <meta name="description" content="Photo gallery from Don's Pole Vault Academy — training sessions, Ooty camp, competitions, and team moments." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .gallery-placeholder-img {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: rgba(255,255,255,0.6);
+      background: linear-gradient(135deg, var(--green) 0%, #2E7D32 100%);
+      min-height: 220px;
+    }
+    .gallery-placeholder-img.ooty   { background: linear-gradient(135deg, #1a3d00, #2E7D32); }
+    .gallery-placeholder-img.comp   { background: linear-gradient(135deg, #1B3A5E, #2e5d7d); }
+    .gallery-placeholder-img.team   { background: linear-gradient(135deg, #3d1a00, #7d3d2e); }
+    .gallery-placeholder-img p      { font-size: 0.8rem; opacity: 0.7; margin-top: 8px; font-family:'Open Sans',sans-serif; }
+    .gallery-item { aspect-ratio: 4/3; }
+  </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-logo">DPVA</div>
+      <div class="nav-title">Don's Pole Vault Academy<span>Chennai, Tamil Nadu · Est. 2005</span></div>
+    </a>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-menu">
+      <li><a href="index.html"          class="nav-link">Home</a></li>
+      <li><a href="about.html"          class="nav-link">About</a></li>
+      <li><a href="achievements.html"   class="nav-link">Achievements</a></li>
+      <li><a href="gallery.html"        class="nav-link">Gallery</a></li>
+      <li><a href="rural-training.html" class="nav-link">Rural Training</a></li>
+      <li><a href="drills.html"         class="nav-link">Drills</a></li>
+      <li><a href="ooty-camp.html"      class="nav-link">Ooty Camp</a></li>
+      <li><a href="sponsorship.html"    class="nav-link">Sponsorship</a></li>
+      <li><a href="contact.html"        class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Gallery</span></div>
+  <h1>Photo <span>Gallery</span></h1>
+  <p>Moments from the training ground, the mountains of Ooty, and the competition stage.</p>
+</div>
+
+<!-- GALLERY SECTION -->
+<section class="section">
+  <div class="container">
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs fade-in">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="training">Training</button>
+      <button class="filter-btn" data-filter="ooty">Ooty Camp</button>
+      <button class="filter-btn" data-filter="competitions">Competitions</button>
+      <button class="filter-btn" data-filter="team">Team</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+
+      <!-- Training Photos -->
+      <div class="gallery-item fade-in" data-category="training" data-src="drillspic011 - Copy - Copy.jpg" data-caption="Training Drills — Pole Vault Practice, Nehru Stadium">
+        <img src="drillspic011 - Copy - Copy.jpg" alt="Drills Training" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Training Drills — Nehru Stadium, Chennai</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="training" data-src="overthebar013 - Copy - Copy.jpg" data-caption="Bar Clearance — Vault Technique Training">
+        <img src="overthebar013 - Copy - Copy.jpg" alt="Over the Bar" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Bar Clearance — Vault Technique</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="training" data-src="overthebar022 - Copy - Copy.jpg" data-caption="Over the Bar — Pole Vault Training Session">
+        <img src="overthebar022 - Copy - Copy.jpg" alt="Over the Bar 2" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Over the Bar — Full Vault Practice</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="training" data-src="overthebar033 - Copy - Copy.jpg" data-caption="Vault Training — Bar Clearance Technique">
+        <img src="overthebar033 - Copy - Copy.jpg" alt="Over the Bar 3" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Vault Training — Bar Clearance Technique</div>
+      </div>
+
+      <!-- Ooty Camp Photos -->
+      <div class="gallery-item fade-in" data-category="ooty" data-src="outings012 - Copy - Copy.jpg" data-caption="Ooty Trekking Camp — Annual Altitude Training">
+        <img src="outings012 - Copy - Copy.jpg" alt="Ooty Camp" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Annual Ooty Trekking Camp</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="ooty" data-src="outings064 - Copy - Copy.jpg" data-caption="Athletes Trekking — Nilgiri Hills, Ooty">
+        <img src="outings064 - Copy - Copy.jpg" alt="Ooty Trekking" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Trekking the Nilgiri Hills, Ooty</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="ooty" data-src="outings072 - Copy - Copy.jpg" data-caption="Altitude Training — Ooty Camp">
+        <img src="outings072 - Copy - Copy.jpg" alt="Ooty Camp 3" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Altitude Training — Ooty Camp</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="ooty" data-src="outings082 - Copy - Copy.jpg" data-caption="Endurance Trek — 15km Ooty Altitude Camp">
+        <img src="outings082 - Copy - Copy.jpg" alt="Ooty Trek" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">15km Endurance Trek — Ooty</div>
+      </div>
+
+      <!-- Competition Photos -->
+      <div class="gallery-item fade-in" data-category="competitions" data-src="won-gold-2021-september-40-warangal-60th-national-open-01winner.jpg" data-caption="S. Siva — Winner, 60th National Open Athletics Championship, Warangal 2021">
+        <img src="won-gold-2021-september-40-warangal-60th-national-open-01winner.jpg" alt="S. Siva National Champion" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">S. Siva — National Champion, Warangal 2021 🏆</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="competitions" data-src="won-gold-2021-september-40-warangal-60th-national-open-02withgerardwilcox.jpg" data-caption="S. Siva with Gerard Mark Wilcox — Warangal 2021">
+        <img src="won-gold-2021-september-40-warangal-60th-national-open-02withgerardwilcox.jpg" alt="Siva with Gerard" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">S. Siva &amp; Gerard Mark Wilcox — Warangal 2021</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="competitions" data-src="won-gold-2021-september-40-warangal-60th-national-open-03team.jpg" data-caption="DPVA Team — 60th National Open Athletics Championship, Warangal">
+        <img src="won-gold-2021-september-40-warangal-60th-national-open-03team.jpg" alt="Team at Warangal" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">DPVA Team — National Championship, Warangal</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="competitions" data-src="2017_interstate3.jpg" data-caption="2017 Interstate Athletics Championship — DPVA Athletes">
+        <img src="2017_interstate3.jpg" alt="2017 Interstate" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">2017 Interstate Athletics Championship</div>
+      </div>
+
+      <!-- Team Photos -->
+      <div class="gallery-item fade-in" data-category="team" data-src="team 1 photo.jpeg" data-caption="Don's Pole Vault Academy — Team Photo, Nehru Stadium">
+        <img src="team 1 photo.jpeg" alt="Team Photo" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Don's Pole Vault Academy — Team Photo</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="team" data-src="team022.jpg" data-caption="Academy Squad — Training Group at Nehru Stadium">
+        <img src="team022.jpg" alt="Team 2" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Academy Squad — Nehru Stadium, Chennai</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="team" data-src="team032.jpg" data-caption="DPVA Athletes — Group Training Session">
+        <img src="team032.jpg" alt="Team 3" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">DPVA Athletes — Group Training Session</div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="team" data-src="atheletegerardfull2 - Copy - Copy.jpg" data-caption="Gerard Mark Wilcox — Silver Medallist, Deaf Olympics 2005">
+        <img src="atheletegerardfull2 - Copy - Copy.jpg" alt="Gerard Mark Wilcox" style="width:100%;height:100%;object-fit:cover;" />
+        <div class="gallery-caption">Gerard Mark Wilcox — Deaf Olympics Silver Medallist</div>
+      </div>
+
+    </div><!-- /.gallery-grid -->
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <div class="lightbox-content">
+    <button id="lightbox-close" class="lightbox-close">✕</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="Gallery Photo" />
+    <p id="lightbox-cap" class="lightbox-caption"></p>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <h2>Want to Be Part of Our Next Chapter?</h2>
+  <p>Join us as an athlete, sponsor, or volunteer — help us create more moments worth capturing.</p>
+  <div class="btn-group">
+    <a href="contact.html"     class="btn btn-primary">Get Involved</a>
+    <a href="ooty-camp.html"   class="btn btn-outline">See the Ooty Camp</a>
+  </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Don's Pole Vault Academy</h3>
+      <p class="tagline">"Professional Training for Poor Athletes in Pole Vault Event"</p>
+      <p>Non-profit sports training academy. Founded 2005 by Chief Coach Don Wilcox. Nehru Stadium, Chennai.</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon">f</a><a href="#" class="social-icon">▶</a>
+        <a href="#" class="social-icon">📷</a><a href="#" class="social-icon">𝕏</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+      <li><a href="achievements.html">Achievements</a></li><li><a href="gallery.html">Gallery</a></li>
+      <li><a href="rural-training.html">Rural Training</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Programs</h4><ul>
+      <li><a href="drills.html">Training Drills</a></li><li><a href="ooty-camp.html">Ooty Camp</a></li>
+      <li><a href="sponsorship.html">Sponsorship</a></li><li><a href="contact.html">Contact Us</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4>
+      <div class="footer-contact-item"><span class="ic">📍</span><span>Nehru Stadium, Chennai, Tamil Nadu</span></div>
+      <div class="footer-contact-item"><span class="ic">📞</span><a href="tel:+919884378016">+91-98843-78016</a></div>
+      <div class="footer-contact-item"><span class="ic">✉️</span><a href="mailto:donspolevault@gmail.com">donspolevault@gmail.com</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Don's Pole Vault Academy. All Rights Reserved.</span>
+    <span>Built with ❤️ for the Athletes of Tamil Nadu</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
